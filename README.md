@@ -34,9 +34,10 @@ It also reinforced the importance of handling sensitive information responsibly 
 **Tools and Environment:** Kali Linux, terminal, curl, web browser and PDF inspection tools.
 
 This assessment was conducted within the stated training-project authorization. Sensitive records and identifying information have been excluded from the public project documentation.
-
 I’m grateful for the opportunity to keep learning and building practical cybersecurity skills through Networkwalks.
 
-Sanitized version of report
+My sanitized penetration-testing report for the Networkwalks B084 cybersecurity training project.
+
+📥 [Click here to view or download the PDF report](https://github.com/Preschy-apk/CHINENYEPRECIOUS-NETWORKWALKS-B084-WEEK4-WEB-APPLICATION-SECURITY-ASSESSMENT/raw/refs/heads/main/Healthcare_Web_App_Security_Assessment_GitHub_Sanitized.pdf)
 
 #Cybersecurity #EthicalHacking #PenetrationTesting #WebApplicationSecurity #SQLInjection #KaliLinux #Networkwalks #CybersecurityPortfolio #B084
