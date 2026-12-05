@@ -36,5 +36,7 @@ It also reinforced the importance of handling sensitive information responsibly 
 This assessment was conducted within the stated training-project authorization. Sensitive records and identifying information have been excluded from the public project documentation.
 
 I’m grateful for the opportunity to keep learning and building practical cybersecurity skills through Networkwalks.
+
 Sanitized version of report
+
 #Cybersecurity #EthicalHacking #PenetrationTesting #WebApplicationSecurity #SQLInjection #KaliLinux #Networkwalks #CybersecurityPortfolio #B084
